@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة الديون والأقساط بلا فوائد — إرث المسلم</title>
+<meta name="description" content="جدول سداد شهري بلا فوائد.">
+<meta property="og:title" content="حاسبة الديون والأقساط بلا فوائد — إرث المسلم">
+<meta property="og:description" content="جدول سداد شهري بلا فوائد.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_YE">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+</head>
+<body data-page="debt-calc">
+<div id="site-header"></div>
+<main id="main" class="wrap">
+<p class="small muted"><a href="/tools.html">الأقسام والخدمات</a> ← الأدوات والحاسبات</p>
+<h1>حاسبة الديون والأقساط بلا فوائد</h1>
+<p class="muted">احسب جدول سداد دينك أو قسطك الشهري دون أي فوائد، وانسخ الجدول أو شاركه.</p>
+
+<div class="card"><div class="grid c2"><label>المبلغ الكلي<input id="debt-total" type="number" min="0" step="any" inputmode="decimal" placeholder="أدخل مبلغ دينك"></label><label>عدد الشهور<input id="debt-months" type="number" min="1" max="360" value="12"></label><label>العملة<input id="debt-cur" type="text" value="ريال"></label><label>أول شهر سداد<input id="debt-start" type="month"></label></div><p id="debt-result" class="alert info" role="status"></p><div id="debt-table"></div><p class="share-row"><button class="btn sm ghost" id="debt-copy" type="button">نسخ الجدول</button></p></div>
+<div id="page-list" class="grid c2"></div>
+<section class="section"><h2>أقسام إضافية مرتبطة</h2><div id="page-list-130" class="grid c2"></div></section>
+</main>
+<div id="site-footer"></div>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/common.js?v=20261225j" defer></script>
+<script src="/assets/site090.js?v=20261225j" defer></script>
+<script src="/assets/site130.js?v=20261225j" defer></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محول التاريخ الهجري والميلادي — إرث المسلم</title>
+<meta name="description" content="حوّل بين التاريخ الهجري بتقويم أم القرى والتاريخ الميلادي في الاتجاهين، مع تنبيه اختلاف رؤية الهلال لبدايات رمضان والعيدين.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="محول التاريخ الهجري والميلادي — إرث المسلم">
+<meta property="og:description" content="حوّل بين التاريخ الهجري بتقويم أم القرى والتاريخ الميلادي في الاتجاهين، مع تنبيه اختلاف رؤية الهلال لبدايات رمضان والعيدين.">
+<meta property="og:locale" content="ar_AR">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+
+<main class="wrap section">
+<p><a href="/tools.html">الأدوات</a> ← محول التاريخ</p>
+<h1>محول التاريخ الهجري والميلادي</h1>
+<p class="muted">اليوم: <strong id="d-today">…</strong></p>
+<div class="ad-slot" data-ad-slot="date-top" hidden aria-hidden="true"></div>
+<div class="grid c2">
+<section class="card gold-top"><h2>من الميلادي إلى الهجري</h2>
+<label for="d-greg">التاريخ الميلادي</label><input id="d-greg" type="date">
+<p><button class="btn gold" id="d-to-hijri" type="button">حوّل إلى هجري</button></p>
+<div id="d-hijri-result" aria-live="polite"></div>
+</section>
+<section class="card gold-top"><h2>من الهجري إلى الميلادي</h2>
+<div class="row">
+<div class="grow"><label for="d-hday">اليوم</label><input id="d-hday" type="number" min="1" max="30" inputmode="numeric"></div>
+<div class="grow"><label for="d-hmonth">الشهر</label><select id="d-hmonth"></select></div>
+<div class="grow"><label for="d-hyear">السنة هـ</label><input id="d-hyear" type="number" min="1" max="3000" inputmode="numeric"></div>
+</div>
+<p><button class="btn gold" id="d-to-greg" type="button">حوّل إلى ميلادي</button></p>
+<div id="d-greg-result" aria-live="polite"></div>
+</section>
+</div>
+<div class="ad-slot" data-ad-slot="date-bottom" hidden aria-hidden="true"></div>
+<section class="section"><h2>أقسام إضافية مرتبطة</h2><div id="page-list-130" class="grid c2"></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/tools.js?v=20261225j" defer></script>
+<script src="/assets/site130.js?v=20261225j" defer></script>
+</body>
+</html>
