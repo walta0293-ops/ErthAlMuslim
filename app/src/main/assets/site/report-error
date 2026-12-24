@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أبلغ عن خطأ — إرث المسلم</title>
+<meta name="description" content="أبلغ صاحب مشروع إرث المسلم عن خطأ في معلومة أو مصدر، يصله وحده ولا يُنشر بلاغك.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="أبلغ عن خطأ — إرث المسلم">
+<meta property="og:description" content="أبلغ صاحب مشروع إرث المسلم عن خطأ في معلومة أو مصدر، يصله وحده ولا يُنشر بلاغك.">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap section">
+
+<p><a href="/support.html">الدعم</a> ← أبلغ عن خطأ</p>
+<h1>أبلغ عن خطأ</h1>
+<p class="muted">وجدت معلومة غير دقيقة أو مصدراً غير صحيح في الموقع؟ أخبرنا، وسيصل بلاغك إلى صاحب المشروع وحده ليراجعه بنفسه، ولا يُنشر بلاغك ولا يظهر بريده لك.</p>
+<section class="card gold-top">
+<label for="r-page">الصفحة التي فيها الخطأ</label><select id="r-page"></select>
+<label for="r-message">وصف الخطأ والصواب عندك ومصدره إن عرفته</label>
+<textarea id="r-message" rows="6" maxlength="2000" placeholder="مثال: في صفحة كذا ورد كذا، والصواب كذا بدليل كذا…"></textarea>
+<p class="small muted"><span id="r-count">0</span> / 2000 حرف</p>
+<label for="r-contact">وسيلة تواصل اختيارية إن أردت رداً (بريد أو رقم)</label>
+<input id="r-contact" type="text" maxlength="120" autocomplete="off" placeholder="اختياري">
+<input id="r-website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field">
+<p><button class="btn gold" id="r-send" type="button">أرسل البلاغ</button></p>
+<div id="r-result" aria-live="polite"></div>
+<p class="small muted">يعمل الإرسال بعد نشر الموقع وتشغيل قاعدة البيانات؛ قبل ذلك قد يتعذر وصول البلاغ. لا ترسل كلمات مرور أو بيانات حساسة.</p>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/site050.js?v=20261225j" defer></script>
+</body>
+</html>

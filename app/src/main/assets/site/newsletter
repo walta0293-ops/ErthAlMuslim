@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>النشرة البريدية بإذنك — إرث المسلم</title>
+<meta name="description" content="اشترك بإذن صريح في نشرة تحديثات الموقع.">
+<meta property="og:title" content="النشرة البريدية بإذنك — إرث المسلم">
+<meta property="og:description" content="اشترك بإذن صريح في نشرة تحديثات الموقع.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_YE">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+</head>
+<body data-page="newsletter">
+<div id="site-header"></div>
+<main id="main" class="wrap">
+<p class="small muted"><a href="/tools.html">الأقسام والخدمات</a> ← عن المشروع</p>
+<h1>النشرة البريدية بإذنك</h1>
+<p class="muted">اشترك بإذن صريح في نشرة تحديثات الموقع. كل معلومة بمصدرها وحدودها، والمكرر مدمج مع صفحاته الأصلية في الموقع.</p>
+
+
+<div class="card"><form id="news-form"><label>بريدك الإلكتروني<input id="news-email" type="email" maxlength="120" required placeholder="name@example.com"></label><label><input id="news-consent" type="checkbox" required> أوافق صراحة على حفظ بريدي لنشرة تحديثات إرث المسلم، وأستطيع طلب حذفه أي وقت من صفحة الإبلاغ عن خطأ.</label><label class="hp" aria-hidden="true">اترك هذا فارغاً<input id="news-website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"></label><p><button class="btn gold" type="submit">اشترك بإذني</button></p><p id="news-status" class="small muted" role="status">يُحفظ اشتراكك مشفراً بعد النشر. الإرسال الفعلي للنشرة يبدأ عند تجهيز خدمة بريد الموقع، ولن نرسل شيئاً قبل ذلك ولا نبيع بريدك.</p></form></div>
+<div id="page-list" class="grid c2"></div>
+</main>
+<div id="site-footer"></div>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/common.js?v=20261225j" defer></script>
+<script src="/assets/site100.js?v=20261225j" defer></script>
+</body>
+</html>

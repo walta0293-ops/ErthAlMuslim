@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة زكاة المال — إرث المسلم</title>
+<meta name="description" content="حاسبة زكاة المال من إرث المسلم: النصاب قيمة 85 غراماً من الذهب، والمقدار 2.5% عند بلوغ النصاب ومرور الحول، مع شرح الطريقة والمصدر.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="حاسبة زكاة المال — إرث المسلم">
+<meta property="og:description" content="حاسبة زكاة المال من إرث المسلم: النصاب قيمة 85 غراماً من الذهب، والمقدار 2.5% عند بلوغ النصاب ومرور الحول، مع شرح الطريقة والمصدر.">
+<meta property="og:locale" content="ar_AR">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+
+<main class="wrap section">
+<p><a href="/tools.html">الأدوات</a> ← حاسبة زكاة المال</p>
+<h1>حاسبة زكاة المال</h1>
+<p class="muted">أدخل أموالك الزكوية وسعر غرام الذهب اليوم بعملتك، وستحسب لك الحاسبة النصاب والزكاة المستحقة. كل الحساب في متصفحك.</p>
+<div class="ad-slot" data-ad-slot="zakat-top" hidden aria-hidden="true"></div>
+<div class="grid c2">
+<section class="card gold-top"><h2>بياناتك</h2>
+<label for="z-cash">النقود والأرصدة</label><input id="z-cash" type="number" min="0" step="any" inputmode="decimal" placeholder="أدخل مبلغك">
+<label for="z-nisab-karat">عيار النصاب الذي تعتمده</label><select id="z-nisab-karat">
+<option value="21">عيار 21 — دار الإفتاء المصرية (فتوى 7506)</option>
+<option value="24">عيار 24 — الذهب الخالص عند جهات أخرى</option></select>
+<p class="small muted">النصاب 85 غراماً بالعيار المختار: عيار 21 أخف من الخالص، فـ85 غراماً منه تساوي 74.375 غراماً خالصاً، أي أقل بنحو 12.5%. اختر ما تعتمده جهة الإفتاء عندك.</p>
+<label for="z-gold-grams">الذهب المدخر (غرام)</label><input id="z-gold-grams" type="number" min="0" step="any" inputmode="decimal" placeholder="اتركه فارغاً إن لم يوجد">
+<label for="z-owned-karat">عيار ذهبك المدخر</label><select id="z-owned-karat">
+<option value="21">عيار 21</option><option value="24">عيار 24</option><option value="22">عيار 22</option><option value="18">عيار 18</option></select>
+<label for="z-gold-price">سعر غرام الذهب اليوم بعيار النصاب المختار، بعملتك</label><input id="z-gold-price" type="number" min="0" step="any" inputmode="decimal" placeholder="أدخل سعر اليوم">
+<p class="small muted">أدخل سعر الغرام بعيار النصاب الذي اخترته أعلاه، وقيمة ذهبك المدخر تُحسب بعياره هو نسبةً إليه، فلا يختلط العياران.</p>
+<label for="z-silver-grams">الفضة المدخرة (غرام)</label><input id="z-silver-grams" type="number" min="0" step="any" inputmode="decimal" placeholder="اتركه فارغاً إن لم يوجد">
+<label for="z-silver-price">سعر غرام الفضة اليوم بعملتك</label><input id="z-silver-price" type="number" min="0" step="any" inputmode="decimal" placeholder="اتركه فارغاً إن لم يوجد">
+<label for="z-trade">قيمة عروض التجارة</label><input id="z-trade" type="number" min="0" step="any" inputmode="decimal" placeholder="اتركه فارغاً إن لم يوجد">
+<label for="z-receivables">ديون مرجوّة لك عند غيرك</label><input id="z-receivables" type="number" min="0" step="any" inputmode="decimal" placeholder="اتركه فارغاً إن لم يوجد">
+<label for="z-debts">ديون حالّة عليك تُخصم</label><input id="z-debts" type="number" min="0" step="any" inputmode="decimal" placeholder="اتركه فارغاً إن لم يوجد">
+<label class="check"><input id="z-hawl" type="checkbox"> مرّ على هذا المال عام هجري كامل (الحول) وهو فوق النصاب</label>
+<p><button class="btn gold" id="z-calc" type="button">احسب الزكاة</button></p>
+<div id="z-result" aria-live="polite"></div>
+</section>
+</div>
+<div class="ad-slot" data-ad-slot="zakat-bottom" hidden aria-hidden="true"></div>
+<section class="section"><h2>أقسام إضافية مرتبطة</h2><div id="page-list-130" class="grid c2"></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/tools.js?v=20261225j" defer></script>
+<script src="/assets/site130.js?v=20261225j" defer></script>
+</body>
+</html>

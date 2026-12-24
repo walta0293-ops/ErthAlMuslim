@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المصحف الكريم التفاعلي — إرث المسلم</title>
+<meta name="description" content="مصحف المدينة بصفحاته 604 في وضع «القرآن مطبوع»، ومصحف تفاعلي في وضع «القرآن آلي»: اضغط كلمة أو آية لتعرف المعاني وأحكام التجويد والإعراب والتفسير وسبب النزول، بلا إعلانات.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="المصحف الكريم — قراءة — إرث المسلم">
+<meta property="og:description" content="قراءة المصحف سوراً وآيات بخط كبير وعلامة آخر موضع، نص مشروع التنزيل برخصته مع العزو، بلا إعلانات.">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/UthmanicHafs_V22.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body class="mu-full">
+<header id="site-header"></header>
+<main class="wrap section">
+
+<p><a href="/tools.html">الأدوات</a> ← المصحف الكريم</p>
+<h1>المصحف الكريم التفاعلي</h1>
+<p class="muted">اضغط كلمة أو آية، وستظهر المعاني وأحكام التجويد والإعراب والتفسير وسبب النزول بمصادرها. آخر موضع قرأته محفوظ على جهازك، وهذه الصفحة بلا إعلانات.</p>
+<section class="card gold-top" id="mu-card">
+<button class="mu-tools-toggle" id="mu-tools-toggle" type="button" aria-label="استدعاء الأدوات" aria-expanded="false" title="استدعاء الأدوات"><span aria-hidden="true">⚙</span></button>
+<button class="btn gold" id="mu-exit-full" type="button" hidden aria-label="خروج من ملء الشاشة">خروج من ملء الشاشة ×</button>
+<p class="row" role="group" aria-label="طريقة عرض المصحف"><button class="btn ghost" id="mu-mode-print" data-mu-mode="print" type="button" aria-pressed="false">القرآن مطبوع · 604 صفحات</button><button class="btn gold" id="mu-mode-auto" data-mu-mode="auto" type="button" aria-pressed="true">القرآن آلي</button></p>
+<p class="row"><label for="mu-surah">السورة</label><select id="mu-surah" class="grow"></select>
+<button class="btn ghost" id="mu-bookmark" type="button">آخر موضع قرأته</button></p>
+<p class="row"><a class="btn ghost" href="/quran-search.html">بحث في القرآن</a>
+<a class="btn ghost" href="/quran-search.html#word-count">عدّ الكلمة بمستوياته</a>
+<a class="btn ghost" href="/secrets.html">أسرار القرآن</a>
+<a class="btn ghost" href="/tafsir.html">التفسير الميسر</a></p>
+<div id="mu-status" aria-live="polite">جارٍ تحميل المصحف…</div>
+<p class="small muted mu-flip-hint">في «القرآن آلي» مرّر عمودياً باستمرار كالفيديو من أول السورة إلى آخرها. وفي «القرآن مطبوع» ترى صفحات مصحف المدينة 604 ثابتة كما في الطبعة، وآخر موضع يُحفظ على جهازك.</p>
+<p class="row mu-page-nav"><button class="btn ghost" type="button" data-mu-page="-1" aria-label="الصفحة السابقة">→ الصفحة السابقة</button>
+<span class="small muted grow mu-page-label" aria-live="polite"></span>
+<button class="btn gold" type="button" data-mu-page="1" aria-label="الصفحة التالية">الصفحة التالية ←</button></p>
+<nav class="mu-digital-nav" aria-label="الرجوع من القرآن آلي"><a class="btn ghost mu-digital-home" href="/">الرئيسية</a><a class="btn ghost mu-digital-back" href="/tools.html">رجوع إلى الأدوات</a></nav>
+<nav class="mu-topbar" aria-label="أدوات المصحف العلوية">
+<a class="mu-tool" href="/quran-index.html"><span class="mu-ic" aria-hidden="true">▤</span>الفهرس</a>
+<a class="mu-tool" href="/quran-search.html"><span class="mu-ic" aria-hidden="true">⌕</span>بحث</a>
+<span class="mu-surah-nav" aria-label="السورة الحالية والسابقة والتالية"><button class="mu-surah-side" id="mu-surah-prev-name" type="button" aria-label="السورة السابقة"></button><span class="mu-surah-cur" id="mu-surah-cur-name" aria-current="true">الفاتحة</span><button class="mu-surah-side" id="mu-surah-next-name" type="button" aria-label="السورة التالية"></button></span>
+<button class="mu-tool" id="mu-goto-marks" type="button"><span class="mu-ic mu-ic-mark" aria-hidden="true">🔖</span>العلامات</button>
+<a class="mu-tool" href="/khatm-dua.html"><span class="mu-ic" aria-hidden="true">🤲</span>دعاء الختام</a>
+<button class="mu-tool" id="mu-full-enter" type="button" aria-label="دخول ملء الشاشة"><span class="mu-ic" aria-hidden="true">⛶</span>ملء الشاشة</button>
+<button class="mu-tool" id="mu-settings-btn" type="button" aria-expanded="false"><span class="mu-ic" aria-hidden="true">⚙</span>الضبط</button>
+</nav>
+<div class="mu-settings" id="mu-settings">
+<p class="row" role="group" aria-label="طريقة عرض المصحف"><button class="btn ghost" data-mu-mode="print" type="button" aria-pressed="false">القرآن مطبوع · 604 صفحات</button><button class="btn gold" data-mu-mode="auto" type="button" aria-pressed="true">القرآن آلي</button></p>
+<p class="row"><button class="btn ghost" id="mu-full-btn" type="button">ملء الشاشة تلقائياً</button>
+<button class="btn ghost" id="mu-font-up" type="button">تكبير الخط</button>
+<button class="btn ghost" id="mu-font-down" type="button">تصغير الخط</button></p>
+<p class="row" role="group" aria-label="الرواية"><button class="btn gold" id="mu-riwaya-hafs" type="button" aria-pressed="true">رواية حفص</button>
+<button class="btn ghost" id="mu-riwaya-warsh" type="button" aria-pressed="false">رواية ورش</button>
+<button class="btn ghost" id="mu-tajweed-color" type="button" aria-pressed="false">تلوين التجويد</button></p>
+<p class="small muted" id="mu-riwaya-note">الرواية الحالية: حفص عن عاصم. تلوين التجويد متاح في رواية حفص.</p>
+</div>
+<div class="mu-legend" id="mu-tajweed-legend" hidden>
+<span class="mu-tj-ghunnah">■ غنة</span><span class="mu-tj-ikhfa">■ إخفاء</span><span class="mu-tj-idghaam">■ إدغام</span><span class="mu-tj-iqlab">■ إقلاب</span><span class="mu-tj-qalqalah">■ قلقلة</span><span class="mu-tj-madd">■ مد</span><span class="mu-tj-madd6">■ مد لازم</span><span class="mu-tj-silent">■ لا يُنطق وصلاً</span>
+</div>
+<div class="mu-marks" id="mu-marks-panel" aria-label="علاماتي المحفوظة"></div>
+<div id="mu-text" class="mushaf-text" dir="rtl" aria-label="نص المصحف، مرّر عمودياً باستمرار كالفيديو، وانقر كلمة أو آية للتفسير" tabindex="0"><p class="mu-loading">جارٍ تحميل نص المصحف…</p></div>
+<figure class="mu-print-view" id="mu-print-view" hidden aria-label="صفحة مصحف المدينة المطبوعة">
+<button class="btn gold mu-print-back" id="mu-print-back" type="button">رجوع إلى القرآن آلي</button>
+<a class="btn ghost mu-print-home" href="/" aria-label="الرجوع إلى الصفحة الرئيسية">الرئيسية</a>
+<div class="mu-print-scroll" id="mu-print-scroll">
+<img id="mu-print-img" draggable="false" alt="" width="1080" height="2160" crossorigin="anonymous" decoding="async" fetchpriority="high" referrerpolicy="no-referrer">
+</div>
+<div class="mu-print-controls" role="group" aria-label="التنقل بين صفحات مصحف المدينة">
+<button class="btn ghost" id="mu-print-prev" type="button" aria-label="صفحة المصحف السابقة">→ السابقة</button>
+<label for="mu-print-page">الصفحة</label>
+<input id="mu-print-page" type="number" min="1" max="604" step="1" inputmode="numeric" value="1">
+<button class="btn gold" id="mu-print-go" type="button">اذهب</button>
+<button class="btn gold" id="mu-print-next" type="button" aria-label="صفحة المصحف التالية">التالية ←</button>
+<button class="btn ghost" id="mu-print-theme" type="button" aria-pressed="false">صفحة ليلية</button>
+<button class="btn ghost" id="mu-print-fit" type="button" aria-pressed="true" disabled>الصفحة ثابتة كاملة</button>
+<button class="btn gold" id="mu-print-full" type="button" aria-label="دخول ملء الشاشة">⛶ ملء الشاشة</button>
+</div>
+<div class="mu-print-frame" aria-hidden="true"></div>
+<p class="mu-print-topbox mu-print-surahbox" id="mu-print-surahbox" aria-live="polite">سورة …</p>
+<p class="mu-print-topbox mu-print-juzbox" id="mu-print-juzbox" aria-live="polite">الجزء …</p>
+<p class="mu-print-pageno" id="mu-print-pageno" aria-live="polite">صفحة … من 604</p>
+<p id="mu-print-status" aria-live="polite"></p>
+<figcaption class="mu-print-caption" id="mu-print-caption"></figcaption>
+</figure>
+<div class="mu-infostrip" aria-live="polite"><span id="mu-info-surah">السورة: …</span><span id="mu-info-juz">الجزء: …</span><span id="mu-info-hizb">الحزب: …</span><span id="mu-info-wird">الورد: …</span><span id="mu-info-page">الصفحة: …</span></div>
+<nav class="mu-bottombar" aria-label="أدوات الآية المحددة">
+<button class="mu-tool" type="button" data-mu-tool="tafsir"><span class="mu-ic" aria-hidden="true">📖</span>تفسير</button>
+<button class="mu-tool" type="button" data-mu-tool="meanings"><span class="mu-ic" aria-hidden="true">📘</span>معنى الآية</button>
+<button class="mu-tool" type="button" data-mu-tool="irab"><span class="mu-ic" aria-hidden="true">🧭</span>إعراب</button>
+<button class="mu-tool" type="button" data-mu-tool="listen"><span class="mu-ic" aria-hidden="true">▶</span>استماع</button>
+<button class="mu-tool" type="button" data-mu-tool="share"><span class="mu-ic" aria-hidden="true">↗</span>مشاركة</button>
+<button class="mu-tool" type="button" data-mu-tool="copy"><span class="mu-ic" aria-hidden="true">⧉</span>نسخ</button>
+<button class="mu-tool" type="button" data-mu-tool="mark"><span class="mu-ic" aria-hidden="true">🔖</span>حفظ علامة</button>
+</nav>
+<audio id="mu-audio" preload="none"></audio>
+<p class="row mu-page-nav"><button class="btn ghost" id="mu-page-prev" type="button" data-mu-page="-1" aria-label="الصفحة السابقة">→ الصفحة السابقة</button>
+<span id="mu-page-label" class="small muted grow mu-page-label" aria-live="polite"></span>
+<button class="btn gold" id="mu-page-next" type="button" data-mu-page="1" aria-label="الصفحة التالية">الصفحة التالية ←</button></p>
+<p class="row"><button class="btn gold" id="mu-sel-page" type="button">تحديد الآيات الظاهرة</button>
+<button class="btn gold" id="mu-sel-surah" type="button">تحديد السورة كاملة</button></p>
+<p class="row"><button class="btn ghost" id="mu-prev" type="button">السورة السابقة</button>
+<button class="btn gold" id="mu-next" type="button">السورة التالية</button></p>
+<section class="card gold-top" id="mu-panel" aria-label="لوحة نتائج التحديد">
+<button class="btn gold" id="mu-panel-close" type="button" aria-label="إغلاق لوحة النتائج والعودة للقراءة">إغلاق ×</button>
+<h2>نتائج التحديد</h2>
+<p id="mu-sel-label" class="muted" aria-live="polite"></p>
+<p class="row" id="mu-tabs" role="tablist" aria-label="تبويبات نتائج التحديد"></p>
+<div id="mu-tab-body" class="grid"></div>
+</section>
+<p class="small muted">النص من <a href="https://tanzil.net" rel="noopener noreferrer" target="_blank">مشروع التنزيل</a> برخصته، والخط العثماني وصفحات المصحف المطبوع من <a href="https://qurancomplex.gov.sa/mushaf-printing" rel="noopener noreferrer" target="_blank">مجمع الملك فهد</a> بشروطه.</p>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/mushaf140.js?v=20261225j" defer></script>
+<script src="/assets/division.js?v=20261225j" defer></script>
+</body>
+</html>

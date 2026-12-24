@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>زكاة الفطر وعروض التجارة والأسهم — إرث المسلم</title>
+<meta name="description" content="حاسبة زكاة الفطر بالوزن وعروض التجارة والأسهم بمصادرها وحدودها، من موقع إرث المسلم.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="زكاة الفطر وعروض التجارة والأسهم — إرث المسلم">
+<meta property="og:description" content="حاسبة زكاة الفطر بالوزن وعروض التجارة والأسهم بمصادرها وحدودها، من موقع إرث المسلم.">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap section">
+
+<p><a href="/tools.html">الأدوات</a> ← زكاة الفطر وعروض التجارة والأسهم</p>
+<h1>زكاة الفطر وعروض التجارة والأسهم</h1>
+<p class="muted">حسابات مساعدة بمصادرها وحدودها، كلها في متصفحك. ولزكاة المال العامة استخدم <a href="/zakat.html">حاسبة زكاة المال</a>.</p>
+<div class="ad-slot" data-ad-slot="fitr-top" hidden aria-hidden="true"></div>
+<div class="grid c2">
+<section class="card gold-top"><h2>زكاة الفطر بالوزن</h2>
+<label for="f-persons">عدد الأشخاص الذين تزكي عنهم</label>
+<input id="f-persons" type="number" min="1" max="1000" step="1" inputmode="numeric" value="1">
+<label for="f-kg">مقدار الصاع بالكيلوغرام كما يعتمده أهل بلدك</label><select id="f-kg">
+<option value="2.5">2.5 كجم تقريباً</option><option value="3">3 كجم تقريباً (أحوط عند كثيرين)</option></select>
+<label for="f-food">نوع الطعام (اختياري، للمشاركة)</label><input id="f-food" type="text" maxlength="40" placeholder="مثال: أرز أو قمح">
+<label for="f-price">سعر كيلو الطعام بعملتك (اختياري، إن أخرجتها قيمة عند من يجيز)</label>
+<input id="f-price" type="number" min="0" step="any" inputmode="decimal" placeholder="0">
+<p><button class="btn gold" id="f-calc" type="button">احسب زكاة الفطر</button></p>
+<div id="f-result" aria-live="polite"></div>
+</section>
+<section class="card gold-top"><h2>عروض التجارة والأسهم</h2>
+<label for="s-trade">قيمة عروض التجارة بسعر السوق يوم الحول</label>
+<input id="s-trade" type="number" min="0" step="any" inputmode="decimal" placeholder="0">
+<label for="s-mode">أسهمك</label><select id="s-mode">
+<option value="trading">للمتاجرة والمضاربة — الزكاة على قيمتها السوقية</option>
+<option value="investment">للاستثمار الطويل — أدخل الأرباح الموزعة/المبلغ الخاضع عندك</option></select>
+<label for="s-shares">القيمة السوقية للأسهم (للمتاجرة)</label>
+<input id="s-shares" type="number" min="0" step="any" inputmode="decimal" placeholder="0">
+<label for="s-dividends">الأرباح الموزعة/المبلغ الخاضع (للاستثمار الطويل)</label>
+<input id="s-dividends" type="number" min="0" step="any" inputmode="decimal" placeholder="0">
+<p><button class="btn gold" id="s-calc" type="button">احسب</button></p>
+<div id="s-result" aria-live="polite"></div>
+</section>
+</div>
+<p class="small muted">فرض زكاة الفطر صاعاً من طعام ثابت في الصحيحين (متفق عليه)، وتقدير الصاع بالوزن يختلف باختلاف الطعام والبلد؛ اختر 2.5 إلى 3 كجم كما يعتمده أهل بلدك.</p>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/site050.js?v=20261225j" defer></script>
+</body>
+</html>

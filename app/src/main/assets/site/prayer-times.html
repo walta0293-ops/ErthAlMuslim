@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مواقيت الصلاة — إرث المسلم</title>
+<meta name="description" content="مواقيت الصلاة: اختر مدينتك وطريقة الحساب المعتمدة في بلدك، والحساب في جهازك دون إرسال موقعك إلى أي خادم.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="مواقيت الصلاة — إرث المسلم">
+<meta property="og:description" content="مواقيت الصلاة: اختر مدينتك وطريقة الحساب المعتمدة في بلدك، والحساب في جهازك دون إرسال موقعك إلى أي خادم.">
+<meta property="og:locale" content="ar_AR">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+
+<main class="wrap section">
+<p><a href="/tools.html">الأدوات</a> ← مواقيت الصلاة</p>
+<h1>مواقيت الصلاة</h1>
+<p class="muted">اختر مدينتك وطريقة الحساب المعتمدة في بلدك. الحساب يتم في جهازك، وموقعك لا يُرسل إلى أي خادم.</p>
+<div class="grid c2">
+<section class="card gold-top"><h2>مدينتك وطريقة الحساب</h2>
+<label for="p-city">مدينة جاهزة</label><select id="p-city"></select>
+<details class="advanced-coords"><summary>لمن يحتاجها فقط: إدخال المكان يدوياً</summary>
+<div class="row">
+<div class="grow"><label for="p-lat">خط العرض</label><input id="p-lat" type="number" step="any" inputmode="decimal"></div>
+<div class="grow"><label for="p-lng">خط الطول</label><input id="p-lng" type="number" step="any" inputmode="decimal"></div>
+<div class="grow"><label for="p-tz">فرق ساعة بلدك (إن لزم)</label><input id="p-tz" type="number" step="any" inputmode="decimal"></div>
+</div></details>
+<label for="p-date">التاريخ</label><input id="p-date" type="date" dir="rtl"><p class="small muted" id="p-date-label" role="status"></p>
+<label for="p-method">طريقة الحساب</label><select id="p-method"></select><p class="small method-detail" id="p-method-detail" role="status"></p>
+<label for="p-asr">مذهب العصر</label><select id="p-asr">
+<option value="1">الجمهور (الشافعية والمالكية والحنابلة)</option>
+<option value="2">الحنفية</option>
+</select>
+<p class="row"><button class="btn gold" id="p-calc" type="button">احسب المواقيت</button>
+<button class="btn ghost" id="p-geo" type="button">استخدم موقعي الحالي</button></p>
+<p class="small muted">زر الموقع يطلب إذن متصفحك، ويُستخدم موقعك في جهازك فقط لحساب المواقيت. عدّل فرق التوقيت يدوياً عند التوقيت الصيفي في بلدك. اختيار مدينتك يُحفظ في متصفحك فقط.</p>
+<label class="check"><input id="p-notify" type="checkbox"> نبّهني قبل الصلاة</label>
+<label for="p-notify-mins">قبل الأذان بـ</label><select id="p-notify-mins">
+<option value="5">5 دقائق</option><option value="10" selected>10 دقائق</option>
+<option value="15">15 دقيقة</option><option value="30">30 دقيقة</option></select>
+<p class="small muted">التنبيه إشعار متصفح اختياري يعمل <strong>أثناء بقاء الموقع مفتوحاً في متصفحك</strong> فقط؛ إن أغلقت الصفحة فلن يصلك، فلا تعتمد عليه وحده للأذان.</p>
+</section>
+<section class="card"><h2 id="p-title">مواقيت اليوم</h2>
+<div id="p-result" aria-live="polite"><p class="muted">اختر مدينتك ثم اضغط «احسب المواقيت».</p></div>
+<p id="p-next" class="small"></p>
+</section>
+</div>
+<section class="card gold-top" id="adhan-alert">
+<h2>تنبيه الأذان: صوتي أو بصري أو صامت</h2>
+<p>اختر نمط التنبيه عند دخول وقت الصلاة بحسب آخر مواقيت حسبتها وحُفظت على جهازك:</p>
+<label for="adhan-alert-mode">نمط التنبيه</label><select id="adhan-alert-mode">
+<option value="audio">صوتي (نغمة تنبيه من متصفحك، ليست تسجيل أذان)</option>
+<option value="visual" selected>بصري (شريط ظاهر وإشعار متصفح بإذنك)</option>
+<option value="silent">صامت (اهتزاز إن دعمه جهازك وشريط ظاهر)</option>
+</select>
+<p class="row"><button class="btn gold" id="adhan-alert-test" type="button">جرّب التنبيه الآن</button>
+<button class="btn ghost" id="adhan-alert-permit" type="button">أذن بإشعارات المتصفح</button></p>
+<div id="adhan-alert-banner" aria-live="polite"></div>
+<div class="alert warning"><p><strong>تنبيه:</strong> في الموقع يعمل التنبيه <strong>والموقع مفتوح في متصفحك فقط</strong> وبقدر ما يسمح المتصفح (الصوت قد يحتاج تفاعلاً سابقاً مع الصفحة، والاهتزاز والإشعارات تختلف باختلاف الجهاز والمتصفح). إن أغلقت الموقع فلن يصلك تنبيه؛ التنبيه والموقع مغلق يكون في تطبيق الجوال لاحقاً بإذن الله. فلا تعتمد على تنبيه الموقع وحده للأذان.</p></div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/tools.js?v=20261225j" defer></script>
+<script src="/assets/site157.js?v=20261225j" defer></script>
+</body>
+</html>

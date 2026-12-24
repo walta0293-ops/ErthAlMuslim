@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الدعم والتواصل — إرث المسلم</title>
+<meta name="description" content="رفيقك في رحلتك الإيمانية">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap section"><h1>الدعم والتواصل</h1>
+<div class="grid c2"><div class="card"><h2>أرسل رسالة</h2>
+<form id="support-form" novalidate>
+<label for="s-name">الاسم</label><input id="s-name" name="name" maxlength="80" required autocomplete="name">
+<label for="s-email">البريد الإلكتروني للرد عليك</label><input id="s-email" name="email" type="email" maxlength="254" required autocomplete="email">
+<label for="s-msg">رسالتك</label><textarea id="s-msg" name="message" maxlength="5000" required></textarea>
+<p class="small muted">نحفظ بريدك مشفّراً ونستخدمه للرد فقط. تُحذف طلبات الدعم المغلقة بعد 365 يوماً.</p>
+<p><button class="btn" type="submit">إرسال</button></p><p id="s-msgbox" role="status"></p></form></div>
+<div class="card"><h2>روابط التواصل</h2><div id="contact-links"><p><a href="https://www.instagram.com/erth.almuslim" rel="noopener noreferrer" target="_blank">إنستجرام <span class="ltr" dir="ltr">@erth.almuslim</span></a></p><p><a href="https://www.facebook.com/61598115830044" rel="noopener noreferrer" target="_blank">فيسبوك «إرث المسلم»</a></p><p><a href="https://whatsapp.com/channel/0029Vb9MSze9xVJmjYZTKH1r" rel="noopener noreferrer" target="_blank">قناة واتساب «إرث المسلم»</a></p><p><a href="https://t.me/ERTH_ALMUSLIM" rel="noopener noreferrer" target="_blank">تيليجرام <span class="ltr" dir="ltr">@ERTH_ALMUSLIM</span></a></p><p><a href="mailto:walidalaataa@gmail.com">البريد الإلكتروني <span class="ltr" dir="ltr">walidalaataa@gmail.com</span></a></p></div></div></div></main><footer id="site-footer"></footer>
+<script src="/assets/support.js?v=20261225j" defer></script>
+</body>
+</html>

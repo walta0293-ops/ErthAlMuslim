@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /account.html
+Disallow: /export-data.html
+Disallow: /delete-account.html
+Disallow: /reset-password.html
+Disallow: /verify-email.html
+Sitemap: https://erth-almuslim-production.up.railway.app/sitemap.xml

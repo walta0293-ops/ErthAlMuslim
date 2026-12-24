@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خطة ختمة القرآن — إرث المسلم</title>
+<meta name="description" content="خطة ختمة قرآن بمدة تختارها وتقدم محفوظ على جهازك، من موقع إرث المسلم.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="خطة ختمة القرآن — إرث المسلم">
+<meta property="og:description" content="خطة ختمة قرآن بمدة تختارها وتقدم محفوظ على جهازك، من موقع إرث المسلم.">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap section">
+
+<p><a href="/tools.html">الأدوات</a> ← خطة ختمة القرآن</p>
+<h1>خطة ختمة القرآن</h1>
+<p class="muted">اختر مدة الختمة، وسنقسم صفحات المصحف (604 صفحات في طبعة مجمع الملك فهد) على أيامها. تقدمك يُحفظ على جهازك فقط ولا يُرسل لأي خادم. هذه الصفحة بلا إعلانات.</p>
+<section class="card gold-top">
+<label for="k-days">مدة الختمة</label><select id="k-days">
+<option value="7">7 أيام</option><option value="15">15 يوماً</option>
+<option value="30" selected>30 يوماً (جزء كل يوم)</option><option value="60">60 يوماً</option>
+<option value="90">90 يوماً</option><option value="custom">مدة مخصصة…</option></select>
+<label for="k-custom" id="k-custom-label" hidden>عدد الأيام</label>
+<input id="k-custom" type="number" min="1" max="3650" step="1" inputmode="numeric" hidden>
+<div id="k-plan" aria-live="polite"></div>
+<label for="k-done">الصفحات التي قرأتها حتى الآن</label>
+<input id="k-done" type="number" min="0" max="604" step="1" inputmode="numeric" value="0">
+<p class="row"><button class="btn gold" id="k-add" type="button">أتممت ورد اليوم</button>
+<button class="btn ghost" id="k-reset" type="button">بدء ختمة جديدة</button></p>
+<div class="progress" role="progressbar" aria-label="تقدم الختمة" aria-valuemin="0" aria-valuemax="100" id="k-bar-wrap"><div id="k-bar"></div></div>
+<p class="small muted" id="k-status"></p>
+</section>
+<section class="section"><h2>محتوى إضافي</h2><div id="rm-device-bar"></div><div class="card"><div class="grid c2"><label>مدة الختمة بالأيام<input id="pp-days" type="number" min="1" step="1" value="30"></label><label>شهر مواقيت الطباعة<input id="pp-month" type="month"></label><label>خط العرض<input id="pp-lat" type="number" step="any" value="15.3694"></label><label>خط الطول<input id="pp-lng" type="number" step="any" value="44.1910"></label><label>فرق التوقيت عن غرينتش (ساعات)<input id="pp-tz" type="number" step="any" value="3"></label><label>سنة التقويم الهجري<input id="pp-year" type="number" step="1"></label></div><p class="share-row"><button class="btn gold" id="pp-print" type="button">اطبع الصفحة</button></p><p id="pp-result" class="alert info" role="status"></p><div id="pp-table"></div><div id="pp-cal"></div></div><div id="page-list-120" class="grid c2"></div></section>
+<section class="section"><h2>أقسام إضافية مرتبطة</h2><div id="page-list-130" class="grid c2"></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/site060.js?v=20261225j" defer></script>
+<script src="/assets/site120.js?v=20261225j" defer></script>
+<script src="/assets/site130.js?v=20261225j" defer></script>
+</body>
+</html>

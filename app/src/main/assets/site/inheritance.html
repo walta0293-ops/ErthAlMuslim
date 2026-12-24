@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة المواريث المبسطة — إرث المسلم</title>
+<meta name="description" content="حاسبة مواريث مبسطة للحالات الأساسية بأنصبة قرآنية موثقة بالمصدر، إرشادية لا تغني عن مختص، من موقع إرث المسلم.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="حاسبة المواريث المبسطة — إرث المسلم">
+<meta property="og:description" content="حاسبة مواريث مبسطة للحالات الأساسية بأنصبة قرآنية موثقة بالمصدر، إرشادية لا تغني عن مختص، من موقع إرث المسلم.">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap section">
+
+<p><a href="/tools.html">الأدوات</a> ← حاسبة المواريث المبسطة</p>
+<h1>حاسبة المواريث المبسطة</h1>
+<p class="muted">للحالات الأساسية الشائعة فقط: زوج أو زوجة، أبناء، بنات، أب، أم. الأنصبة من سورة النساء كما هو مبين عند كل نصيب.</p>
+<div class="ad-slot" data-ad-slot="inheritance-top" hidden aria-hidden="true"></div>
+<div class="grid c2">
+<section class="card gold-top"><h2>بيانات التركة والورثة</h2>
+<label for="i-estate">صافي التركة بعد الديون والوصية الشرعية، بعملتك</label>
+<input id="i-estate" type="number" min="0" step="any" inputmode="decimal" placeholder="مثال: 120000">
+<label for="i-spouse">الزوج/الزوجة</label><select id="i-spouse">
+<option value="none">لا يوجد</option><option value="husband">المتوفى زوجة ولها زوج</option>
+<option value="wife">المتوفى زوج وله زوجة</option></select>
+<label for="i-sons">عدد الأبناء الذكور</label><input id="i-sons" type="number" min="0" max="50" step="1" inputmode="numeric" placeholder="0">
+<label for="i-daughters">عدد البنات</label><input id="i-daughters" type="number" min="0" max="50" step="1" inputmode="numeric" placeholder="0">
+<label class="check"><input id="i-father" type="checkbox"> الأب حي</label>
+<label class="check"><input id="i-mother" type="checkbox"> الأم حية</label>
+<p><button class="btn gold" id="i-calc" type="button">احسب الأنصبة</button></p>
+<div id="i-result" aria-live="polite"></div>
+</section>
+</div>
+<section class="section"><h2>أقسام إضافية مرتبطة</h2><div id="page-list-130" class="grid c2"></div></section>
+<p class="small muted">حاسبة تعليمية للحالات الأساسية، لا تغني عن مختص أو محكمة؛ والأنصبة من سورة النساء.</p>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/site050.js?v=20261225j" defer></script>
+<script src="/assets/site130.js?v=20261225j" defer></script>
+</body>
+</html>

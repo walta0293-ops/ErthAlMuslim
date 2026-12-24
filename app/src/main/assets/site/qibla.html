@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اتجاه القبلة — إرث المسلم</title>
+<meta name="description" content="اتجاه القبلة من مدينتك أو موقعك بإذنك، بزاوية محسوبة نحو الكعبة المشرفة، بلا إعلانات، من موقع إرث المسلم.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="اتجاه القبلة — إرث المسلم">
+<meta property="og:description" content="اتجاه القبلة من مدينتك أو موقعك بإذنك، بزاوية محسوبة نحو الكعبة المشرفة، بلا إعلانات، من موقع إرث المسلم.">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap section">
+
+<p><a href="/tools.html">الأدوات</a> ← اتجاه القبلة</p>
+<h1>اتجاه القبلة</h1>
+<p class="muted">زاوية القبلة من مدينتك المختارة أو من موقعك بإذنك الصريح، محسوبة في متصفحك نحو الكعبة المشرفة. هذه الصفحة بلا إعلانات أبداً.</p>
+<div class="grid c2">
+<section class="card gold-top"><h2>مدينتك</h2>
+<label for="q-city">اختر المدينة</label><select id="q-city"></select>
+<p><button class="btn ghost" id="q-geo" type="button">استخدم موقعي الحالي (بإذني)</button></p>
+<p class="small muted">لا يُطلب موقعك إلا بضغطك الزر وموافقتك في المتصفح، ولا يُرسل إلى أي خادم.</p>
+<label for="q-lat">خط العرض</label><input id="q-lat" type="number" step="any" inputmode="decimal">
+<label for="q-lng">خط الطول</label><input id="q-lng" type="number" step="any" inputmode="decimal">
+<p><button class="btn gold" id="q-calc" type="button">احسب اتجاه القبلة</button></p>
+<div id="q-result" aria-live="polite"></div>
+</section>
+<section class="card"><h2>البوصلة</h2>
+<div class="compass" role="img" aria-label="بوصلة تشير بسهم ذهبي إلى اتجاه القبلة">
+<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<text x="100" y="26" text-anchor="middle" class="compass-n">شمال</text>
+<text x="100" y="186" text-anchor="middle" class="compass-s">جنوب</text>
+<text x="182" y="106" text-anchor="middle" class="compass-e">شرق</text>
+<text x="18" y="106" text-anchor="middle" class="compass-w">غرب</text>
+<g id="q-needle"><path d="M100 22 L112 100 L100 88 L88 100 Z" fill="currentColor"/><circle cx="100" cy="100" r="7" fill="currentColor"/></g></svg>
+</div>
+<p class="small muted" id="q-note">السهم الذهبي يشير إلى القبلة إذا وجّهت أعلى هاتفك نحو الشمال. إن دعمت بوصلة جهازك التدوير الحي فسيتحرك السهم معك بعد إذنك.</p>
+<p><button class="btn ghost" id="q-compass" type="button">فعّل بوصلة الجهاز الحية</button></p>
+</section>
+</div>
+<p class="small muted">الأصل في استقبال القبلة: سورة البقرة — الآية 144، والحساب تقريبي من إحداثياتك.</p>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/site050.js?v=20261225j" defer></script>
+</body>
+</html>

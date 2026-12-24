@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حفظ القرآن — خطة ومراجعة واختبار — إرث المسلم</title>
+<meta name="description" content="خطة حفظ آيات يومية ومراجعة واختبار إخفاء كلمات على جهازك، من موقع إرث المسلم.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="حفظ القرآن — خطة ومراجعة واختبار — إرث المسلم">
+<meta property="og:description" content="خطة حفظ آيات يومية ومراجعة واختبار إخفاء كلمات على جهازك، من موقع إرث المسلم.">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap section">
+
+<p><a href="/mushaf.html">المصحف</a> ← حفظ القرآن</p>
+<h1>حفظ القرآن — خطة ومراجعة واختبار</h1>
+<p class="muted">خطة آيات يومية وتقدم ومراجعة محفوظة على جهازك، واختبار إخفاء كلمات من نص مشروع التنزيل المرخص إن رُفع. هذه الصفحة بلا إعلانات أبداً.</p>
+<section class="card gold-top"><h2>خطتي</h2>
+<label for="mem-surah">السورة التي تحفظها</label><select id="mem-surah"></select>
+<label for="mem-per">آيات جديدة كل يوم</label><input id="mem-per" type="number" min="1" max="50" step="1" inputmode="numeric" value="5">
+<label for="mem-done">الآيات التي حفظتها من هذه السورة</label><input id="mem-done" type="number" min="0" step="1" inputmode="numeric" value="0">
+<div id="mem-plan" aria-live="polite"></div>
+<p class="row"><button class="btn gold" id="mem-add" type="button">أتممت ورد الحفظ اليوم</button>
+<button class="btn ghost" id="mem-review" type="button">راجعت المحفوظ اليوم</button></p>
+<p class="small muted" id="mem-status"></p>
+</section>
+<section class="card"><h2>اختبار إخفاء الكلمات</h2>
+<p class="small muted">يُخفي كلمات من آية من سورتك لتسترجعها من حفظك، من نص مشروع التنزيل المرخص. إن لم يظهر فملف النص لم يُرفع بعد كما في صفحة المصحف.</p>
+<p><button class="btn gold" id="mem-test" type="button">ابدأ الاختبار</button>
+<button class="btn ghost" id="mem-reveal" type="button">أظهر الكلمات</button></p>
+<div id="mem-test-box" aria-live="polite"></div>
+</section>
+<section class="section"><h2>أقسام إضافية مرتبطة</h2><div id="page-list-130" class="grid c2"></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/site080.js?v=20261225j" defer></script>
+<script src="/assets/site130.js?v=20261225j" defer></script>
+</body>
+</html>

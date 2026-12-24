@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ميزات إضافية — إرث المسلم</title>
+<meta name="description" content="بحث صوتي ومفضلة ومزامنة حساب وتنبيه يومي ومسابقة أسبوعية والمشاركة برمز الاستجابة السريعة وروابط ترجمة المعاني الرسمية.">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap section prose">
+<h1>ميزات إضافية</h1>
+<p>هذه الصفحة تجمع البنود التي طلب وليد إضافتها كلها قدر الإمكان دون نقص، وتربطها بما هو موجود أصلاً في الموقع. النصوص المنقولة حرفياً بمصادرها «بدون تحريف الكلمات»، والملخصات موسومة بأنها بصياغة الموقع.</p>
+<p id="idea-status" class="alert info" role="status">اختر أداة من الأسفل.</p>
+
+<section class="section"><h2>1. السرعة والنسخة الخفيفة</h2>
+<p>الخادم يضغط النصوص، وعامل الخدمة يخزن هيكل الموقع بعد أول زيارة، و<a href="/lite-mode.html">الوضع الخفيف</a> يوقف الصور والحركة لضعف الإنترنت.</p>
+<button class="btn gold" id="lite-on" type="button">فعّل الوضع الخفيف الآن</button></section>
+
+<section class="section"><h2>2. البحث الصوتي</h2>
+<p>قل كلمة أو جزء آية أو موضوعاً، فيبحث في أقسام الموقع. يعمل إن دعم متصفحك التعرف على الصوت بالعربية، وإلا استخدم البحث المكتوب في الأعلى أو <a href="/site-tools.html">أدوات الموقع</a>.</p>
+<p><button class="btn gold" id="voice-search" type="button">ابحث بصوتك</button></p>
+<div id="voice-results" class="grid c2"></div></section>
+
+<section class="section"><h2>3. المفضلة والعلامات وآخر قراءة</h2>
+<p>احفظ صفحاتك هنا وعلى جهازك، أو من <a href="/my-library.html">مكتبتي</a>. آخر موضع في المصحف محفوظ في <a href="/mushaf.html">المصحف</a>.</p>
+<p><select id="fav-page" aria-label="اختر صفحة للمفضلة"></select>
+<button class="btn gold" id="fav-add" type="button">أضف للمفضلة</button></p>
+<div id="fav-list" class="grid c2"></div></section>
+
+<section class="section"><h2>4. المتابعة عبر الأجهزة بحساب</h2>
+<p>إن سجلت دخولك في <a href="/account.html">حسابك</a>، احفظ مفضلتك ووقت تنبيهك ونتيجة مسابقتك في تفضيلات حسابك واسترجعها على جهاز آخر. بلا حساب تبقى على جهازك وحدك، ويمكنك تصديرها من مكتبتي.</p>
+<p><button class="btn gold" id="sync-save" type="button">احفظ في حسابي</button>
+<button class="btn" id="sync-load" type="button">استرجع من حسابي</button></p></section>
+
+<section class="section"><h2>5. تنبيه يومي بآية وذكر</h2>
+<p>اختر وقتاً فينبهك الموقع أثناء فتحه، وبإشعار المتصفح إن أذنت. حد صريح: لا يعمل والمتصفح مغلق؛ تنبيهات الصلاة في <a href="/prayer-times.html">مواقيت الصلاة</a>.</p>
+<p><input id="daily-time" type="time" value="07:00" aria-label="وقت التنبيه اليومي">
+<button class="btn gold" id="daily-save" type="button">احفظ التنبيه</button>
+<button class="btn" id="daily-test" type="button">جرّب الآن</button></p>
+<div id="daily-card" class="card"></div></section>
+
+<section class="section"><h2>6. المصحف ليلاً وخط أكبر وترجمة المعاني</h2>
+<p><button class="btn gold" id="mushaf-night" type="button">وضع ليلي وخط أكبر</button>
+<a class="btn" href="/mushaf.html">افتح المصحف</a></p>
+<p>ترجمة معاني القرآن من مصادرها الرسمية: <a href="https://quranenc.com/ar/home" rel="noopener">موسوعة القرآن الكريم</a>، و<a href="https://quran.com" rel="noopener">موقع القرآن الكريم</a>، و<a href="https://qurancomplex.gov.sa" rel="noopener">مجمع الملك فهد لطباعة المصحف الشريف</a>.</p></section>
+
+<section class="section"><h2>7. قصص أطفال مصورة أصلية</h2>
+<p>رسوم أصلية مرسومة داخل الموقع، وقصص ملخصة بصياغة الموقع من القرآن الكريم، ومزيدها في <a href="/kids-quran-stories.html">قصص القرآن للأطفال</a> و<a href="/kids.html">ركن الأطفال</a>.</p>
+<div id="kids-stories" class="grid c2"></div></section>
+
+<section class="section"><h2>8. مسابقة أسبوعية ولوحة نتائج</h2>
+<p>أسئلة هذا الأسبوع من محتوى موثق، ونتيجتك ولوحتك على جهازك أو حسابك. لا جوائز تلقائية؛ الجوائز قرار وليد.</p>
+<div id="weekly-quiz"></div>
+<p><button class="btn gold" id="quiz-check" type="button">صحّح إجاباتي</button></p>
+<div id="quiz-board" class="card"></div></section>
+
+<section class="section"><h2>9. ملاحظات الزوار</h2>
+<p>ملاحظتك تصل وليد وحده ولا تُنشر تلقائياً أبداً. أو أبلغ عن خطأ من <a href="/report-error.html">زر الإبلاغ</a>.</p>
+<p><textarea id="feedback-text" rows="4" maxlength="1500" placeholder="اكتب ملاحظتك أو اقتراحك…" aria-label="ملاحظتك"></textarea></p>
+<p><button class="btn gold" id="feedback-send" type="button">أرسل لوليد للمراجعة</button></p></section>
+
+<section class="section"><h2>10. إحصاءات المالك والمشاركة برمز الاستجابة السريعة والتعريف</h2>
+<p>إحصاءات الزيارات التفصيلية للمالك وحده في <a href="/admin/">لوحة الإدارة</a> بعد تسجيل دخوله، ولا تُعرض للزوار.</p>
+<p><img id="site-qr" alt="رمز QR لموقع إرث المسلم" width="220" height="220"></p>
+<p><button class="btn gold" id="share-site" type="button">شارك الموقع</button>
+<a class="btn" href="/about.html">صفحة التعريف بالموقع وأهدافه</a>
+<a class="btn" href="/story.html">قصتنا</a></p></section>
+
+<section class="section"><h2>مراجعة بنود نص الفكرة</h2>
+<p>كل بند في نص الفكرة النهائي مربوط بقسمه في الموقع أو في <a href="/features20.html">صفحة المزايا</a> و<a href="/sections.html">شبكة الأقسام</a> و<a href="/sitemap.html">خريطة الموقع</a> و<a href="/development.html">تطوير الموقع بكل الطرق</a>.</p>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/idea-complete.js?v=20261225j" defer></script>
+</body>
+</html>
