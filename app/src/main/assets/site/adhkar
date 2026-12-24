@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الأذكار — إرث المسلم</title>
+<meta name="description" content="أذكار الصباح والمساء موثقة بمصادرها مع عدّاد تكرار لكل ذكر، بلا إعلانات، من موقع إرث المسلم.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="إرث المسلم">
+<meta property="og:title" content="الأذكار — إرث المسلم">
+<meta property="og:description" content="أذكار الصباح والمساء موثقة بمصادرها مع عدّاد تكرار لكل ذكر، بلا إعلانات، من موقع إرث المسلم.">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+<script src="/assets/common.js?v=20261225j"></script>
+</head>
+<body>
+<header id="site-header"></header>
+
+<main class="wrap section">
+<p><a href="/tools.html">الأدوات</a> ← الأذكار</p>
+<h1>الأذكار</h1>
+<p class="muted">548 ذكراً معروضاً في 157 مجموعة: مجموعات الموقع الخمس والعشرون (281 ذكراً)، وحصن المسلم كاملاً بأبوابه الـ132 ومداخله الـ267 كما هي دون تحريف الكلمات. كل ذكر بمصدره المسمى وعدّاده. اختر مجموعة من الشريط، أو ابحث، واقرأ واحداً واحداً أو الكل. بلا إعلانات أبداً.</p>
+<p class="small muted">وقف لله تعالى — «حصن المسلم من أذكار الكتاب والسنة» لسعيد بن علي بن وهف القحطاني؛ نصوص أبوابه وعدد تكرارها من الموقع الرسمي لحصن المسلم، والتخريج مع كل مدخل هو تخريج المؤلف في حواشي الكتاب.</p>
+<div class="adhkar-tools">
+<label class="adhkar-search-label" for="adhkar-search">ابحث في الأذكار</label>
+<input id="adhkar-search" class="adhkar-search" type="search" placeholder="مثال: سيد الاستغفار، آية الكرسي، الهم…" autocomplete="off">
+<div class="adhkar-mode" role="group" aria-label="طريقة العرض">
+<button class="btn gold sm" id="adhkar-mode-focus" type="button" aria-pressed="true">واحد واحد</button>
+<button class="btn ghost sm" id="adhkar-mode-list" type="button" aria-pressed="false">الكل</button>
+<button class="btn ghost sm" id="adhkar-font-dec" type="button" aria-label="تصغير خط الذكر">أ−</button>
+<button class="btn ghost sm" id="adhkar-font-inc" type="button" aria-label="تكبير خط الذكر">أ+</button>
+</div>
+</div>
+<div class="adhkar-bar">
+<p class="adhkar-tabs" role="group" aria-label="اختر مجموعة الأذكار">
+<button class="btn gold" id="tab-morning" type="button" aria-pressed="true">أذكار الصباح</button>
+<button class="btn ghost" id="tab-evening" type="button" aria-pressed="false">أذكار المساء</button><button class="btn ghost" id="tab-sleep" type="button" aria-pressed="false">النوم</button><button class="btn ghost" id="tab-wake" type="button" aria-pressed="false">الاستيقاظ</button><button class="btn ghost" id="tab-prayer" type="button" aria-pressed="false">بعد الصلاة</button><button class="btn ghost" id="tab-travel" type="button" aria-pressed="false">السفر</button><button class="btn ghost" id="tab-food" type="button" aria-pressed="false">الطعام</button><button class="btn ghost" id="tab-home" type="button" aria-pressed="false">المنزل</button><button class="btn ghost" id="tab-mosque" type="button" aria-pressed="false">المسجد والأذان</button><button class="btn ghost" id="tab-wudu" type="button" aria-pressed="false">الوضوء</button><button class="btn ghost" id="tab-distress" type="button" aria-pressed="false">الهم والكرب</button><button class="btn ghost" id="tab-general" type="button" aria-pressed="false">أذكار عامة</button><button class="btn ghost" id="tab-clothes" type="button" aria-pressed="false">اللباس والخلاء</button><button class="btn ghost" id="tab-salah" type="button" aria-pressed="false">أذكار الصلاة</button><button class="btn ghost" id="tab-witr" type="button" aria-pressed="false">الاستخارة والوتر</button><button class="btn ghost" id="tab-sick" type="button" aria-pressed="false">المريض والميت</button><button class="btn ghost" id="tab-rain" type="button" aria-pressed="false">المطر والهلال</button><button class="btn ghost" id="tab-occasions" type="button" aria-pressed="false">العطاس والمجلس</button><button class="btn ghost" id="tab-hajj" type="button" aria-pressed="false">الحج والعمرة</button><button class="btn ghost" id="tab-needs" type="button" aria-pressed="false">الحاجات والوسوسة والدين</button><button class="btn ghost" id="tab-family" type="button" aria-pressed="false">الأسرة والمولود والزواج</button><button class="btn ghost" id="tab-fasting" type="button" aria-pressed="false">الصيام والإفطار</button><button class="btn ghost" id="tab-social" type="button" aria-pressed="false">السلام والمجلس والمعاملة</button><button class="btn ghost" id="tab-virtues" type="button" aria-pressed="false">الفضل والخير الجامع</button><button class="btn ghost" id="tab-daily" type="button" aria-pressed="false">يومية ومناسبات</button></p>
+<div class="adhkar-progress" aria-hidden="true"><span id="adhkar-progress-fill"></span></div>
+<p class="adhkar-status" id="adhkar-status" role="status"></p>
+</div>
+<div id="adhkar-list" class="grid adhkar-list"></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/hisn-complete.js?v=20261225j" defer></script>
+<script src="/assets/adhkar.js?v=20261225j" defer></script>
+<script src="/assets/division.js?v=20261225j" defer></script>
+</body>
+</html>

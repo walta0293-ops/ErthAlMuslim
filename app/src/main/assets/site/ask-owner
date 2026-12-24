@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اسأل صاحب المشروع — إرث المسلم</title>
+<meta name="description" content="سؤالك يصل وليد وحده، بلا إفتاء فردي تلقائي.">
+<meta property="og:title" content="اسأل صاحب المشروع — إرث المسلم">
+<meta property="og:description" content="سؤالك يصل وليد وحده، بلا إفتاء فردي تلقائي.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_YE">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261225j">
+</head>
+<body data-page="ask-owner">
+<div id="site-header"></div>
+<main id="main" class="wrap">
+<p class="small muted"><a href="/tools.html">الأقسام والخدمات</a> ← عن المشروع</p>
+<h1>اسأل صاحب المشروع</h1>
+<p class="muted">سؤالك يصل وليد وحده، بلا إفتاء فردي تلقائي. كل معلومة بمصدرها وحدودها، والمكرر مدمج مع صفحاته الأصلية في الموقع.</p>
+
+
+<div class="card"><form id="ask-form"><label>سؤالك لصاحب المشروع<textarea id="ask-text" rows="4" maxlength="1500" required placeholder="اكتب سؤالك أو اقتراحك"></textarea></label><label>وسيلة تواصل اختيارية للرد<input id="ask-contact" type="text" maxlength="120" placeholder="بريد أو رقم (اختياري)" aria-label="وسيلة تواصل اختيارية"></label><label class="hp" aria-hidden="true">اترك هذا فارغاً<input id="ask-website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"></label><p class="small muted" id="ask-count">0 / 1500</p><p><button class="btn gold" type="submit">أرسل لوليد وحده</button></p><p id="ask-status" class="small muted" role="status">يعمل الإرسال بعد نشر الموقع وقاعدة البيانات. لا إفتاء فردي تلقائي؛ الأسئلة الشرعية الخاصة تُحال لأهل العلم.</p></form></div>
+<div id="page-list" class="grid c2"></div>
+</main>
+<div id="site-footer"></div>
+<script src="/assets/tools-calc.js?v=20261225j" defer></script>
+<script src="/assets/common.js?v=20261225j" defer></script>
+<script src="/assets/site100.js?v=20261225j" defer></script>
+</body>
+</html>

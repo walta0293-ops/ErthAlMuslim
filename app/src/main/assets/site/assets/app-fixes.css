@@ -1,0 +1,40 @@
+/* إصلاحات نسخة التطبيق المرآة (فحص 1.5.82) — تُحقن فوق الموقع دون تغيير محتواه */
+/* 1) شريط أدوات المصحف المطبوع فوق الصفحة دائما، أزرار ظاهرة مقروءة */
+.mu-print-controls{position:relative;z-index:1030!important;background:rgba(253,248,234,.98)!important;
+  border:1.6px solid #B8912F;border-radius:12px;padding:8px;box-shadow:0 8px 24px rgba(11,31,58,.25)}
+body.mu-full.mu-controls .mu-print-controls{position:fixed;z-index:1030!important}
+.mu-print-controls .btn,.mu-print-controls button{background:#0B1F3A!important;color:#FFE9A8!important;
+  border:1.6px solid #C9A24B!important;opacity:1!important;font-weight:900;min-height:46px}
+.mu-print-controls .btn.gold{background:#C9A24B!important;color:#1A1405!important}
+.mu-print-controls label{color:#221A0C!important;font-weight:900}
+.mu-print-frame{z-index:1001!important;pointer-events:none!important}
+.mu-print-frame::before,.mu-print-frame::after{content:none!important} /* لا نقاط شاردة */
+.mu-tools-toggle{z-index:1040!important;opacity:1!important}
+/* 2) زرا ملء الشاشة لا يظهران معا */
+body.mu-full #mu-full-enter,body.mu-full #mu-print-full{display:none!important}
+body:not(.mu-full) #mu-exit-full{display:none!important}
+/* 3) صفحة المطبوع كاملة بلا قص حروف وبلا فراغ كبير */
+#mu-print-img{object-fit:contain!important;transform:none!important;max-width:100%!important;
+  width:auto!important;height:100%!important;margin-inline:auto;display:block}
+.mu-print-scroll{display:grid;place-items:center}
+body.mu-full.mushaf-print .mu-print-scroll{aspect-ratio:1/2;max-height:calc(100dvh - 150px)}
+.mu-print-pageno{z-index:1035!important;background:#0B1F3A!important;color:#FFE9A8!important;opacity:1!important}
+.mu-print-topbox{z-index:1035!important;background:#0B1F3A!important;color:#FFE9A8!important;opacity:1!important}
+/* 4) روابط الرجوع واضحة غير مقصوصة */
+.mu-print-back,.mu-print-home{background:#0B1F3A!important;color:#FFE9A8!important;opacity:1!important;
+  border:1.6px solid #C9A24B!important;z-index:1040!important;white-space:nowrap;font-weight:900;
+  max-width:calc(100vw - 24px)}
+/* 5) تباين عناوين الرئيسية وخدماتها */
+.svc b{color:#071633!important;font-weight:900;opacity:1!important}
+.svc .small,.svc-grid .svc .small{color:#1D2F47!important;font-weight:800;opacity:1!important}
+.svc-head h2,main .section h2{color:#071633!important;opacity:1!important}
+main .muted,main .small.muted{color:#22344C!important;opacity:1!important}
+:root[data-theme=dark] .svc-head h2,:root[data-theme=dark] main .section h2{color:#FFF3C4!important}
+:root[data-theme=dark] main .muted,:root[data-theme=dark] main .small.muted{color:#EAF1FC!important}
+/* 7) رقيقة الأذكار غير مقصوصة */
+.adhkar-tabs{padding:10px 20px 16px!important;scroll-padding-inline:20px!important;
+  overflow-x:auto!important;overflow-y:visible!important;-webkit-mask-image:none!important;mask-image:none!important}
+.adhkar-tabs .btn{flex:0 0 auto!important;white-space:nowrap!important;overflow:visible!important;
+  scroll-margin-inline:20px!important;line-height:1.7!important}
+/* 8) تلميح سديم كامل ولوحته داخل الشاشة */
+input[placeholder*="سديم"],textarea[placeholder*="سديم"]{min-width:0!important;text-overflow:clip!important}
